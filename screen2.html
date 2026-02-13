@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./Styles/styles.css">
+    <style>
+        .message-text {
+            font-family: 'Poppins', sans-serif;
+            font-size: 28px;
+            font-weight: 300;
+            color: #444;
+            text-align: center;
+            margin: 40px auto;
+            max-width: 600px;
+            line-height: 1.7;
+        }
+
+        .continue-btn {
+            background: #ff1493;
+            color: white;
+            padding: 16px 50px;
+            font-size: 18px;
+            font-family: 'Poppins', sans-serif;
+            font-weight: 500;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 12px rgba(255, 20, 147, 0.3);
+        }
+
+        .continue-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 16px rgba(255, 20, 147, 0.4);
+        }
+
+        .made-with-love {
+            position: fixed;
+            bottom: 20px;
+            left: 50%;
+            transform: translateX(-50%);
+            text-align: center;
+            color: rgba(255, 255, 255, 0.95);
+            font-family: 'Poppins', sans-serif;
+            font-size: 16px;
+            font-weight: 500;
+            text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);
+            z-index: 1000;
+        }
+
+        /* Mobile Responsive */
+        @media (max-width: 768px) {
+            .container {
+                padding: 40px 30px !important;
+            }
+            
+            .message-text {
+                font-size: 22px;
+                margin: 30px auto;
+                padding: 0 20px;
+            }
+            
+            .continue-btn {
+                padding: 14px 40px;
+                font-size: 16px;
+            }
+            
+            .made-with-love {
+                font-size: 14px;
+                bottom: 15px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .message-text {
+                font-size: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <p class="message-text">
+            I’ve been thinking about how random it is<br>
+            that two people can meet…<br>
+            and suddenly life feels lighter.
+        </p>
+        <button class="continue-btn" onclick="window.location.href='screen3.html'">Keep going</button>
+    </div>
+    
+    <p class="made-with-love">
+        Made with love by Emmanuel
+    </p>
+</body>
+</html>

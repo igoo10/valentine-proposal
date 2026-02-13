@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./Styles/styles.css">
+    <style>
+        .question-text {
+            font-family: 'Poppins', sans-serif;
+            font-size: 52px;
+            font-weight: 500;
+            color: #222;
+            text-align: center;
+            margin: 60px auto 50px;
+            line-height: 1.4;
+            animation: fadeIn 1.2s ease-in;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: scale(0.95); }
+            to { opacity: 1; transform: scale(1); }
+        }
+
+        .buttons-container {
+            display: flex;
+            flex-direction: row;
+            gap: 25px;
+            align-items: center;
+            justify-content: center;
+            margin-top: 50px;
+            animation: fadeInButtons 1.5s ease-in 0.5s forwards;
+            opacity: 0;
+        }
+
+        @keyframes fadeInButtons {
+            to { opacity: 1; }
+        }
+
+        .yes-btn {
+            background: #ff1493;
+            color: white;
+            padding: 18px 60px;
+            font-size: 20px;
+            font-family: 'Poppins', sans-serif;
+            font-weight: 600;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 12px rgba(255, 20, 147, 0.3);
+        }
+
+        .yes-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 18px rgba(255, 20, 147, 0.4);
+        }
+
+        .yes-dramatic-btn {
+            background: #333;
+            color: white;
+            padding: 18px 50px;
+            font-size: 19px;
+            font-family: 'Poppins', sans-serif;
+            font-weight: 500;
+            font-style: italic;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+        }
+
+        .yes-dramatic-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 18px rgba(0, 0, 0, 0.3);
+            background: #444;
+        }
+
+        .made-with-love {
+            position: fixed;
+            bottom: 20px;
+            left: 50%;
+            transform: translateX(-50%);
+            text-align: center;
+            color: rgba(255, 255, 255, 0.95);
+            font-family: 'Poppins', sans-serif;
+            font-size: 16px;
+            font-weight: 500;
+            text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);
+            z-index: 1000;
+        }
+
+        /* Mobile Responsive */
+        @media (max-width: 768px) {
+            .container {
+                padding: 40px 30px !important;
+            }
+            
+            .question-text {
+                font-size: 36px;
+                margin: 40px auto 30px;
+            }
+            
+            .buttons-container {
+                flex-direction: column;
+                gap: 15px;
+                margin-top: 30px;
+            }
+            
+            .yes-btn, .yes-dramatic-btn {
+                padding: 16px 50px;
+                font-size: 18px;
+                width: 80%;
+                max-width: 300px;
+            }
+            
+            .made-with-love {
+                font-size: 14px;
+                bottom: 15px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .question-text {
+                font-size: 30px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1 class="question-text">Will you be my Valentine?</h1>
+        
+        <div class="buttons-container">
+            <button class="yes-btn" onclick="window.location.href='yes.html'">Yes ❤️</button>
+            <button class="yes-dramatic-btn" onclick="window.location.href='ofcourse.html'">Of course 😌</button>
+        </div>
+    </div>
+    
+    <p class="made-with-love">
+        Made with love by Emmanuel
+    </p>
+</body>
+</html>

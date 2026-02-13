@@ -1,46 +1,111 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="./Styles/styles.css">
-    <script src="./script.js" defer></script>
     <style>
-        /* Add your existing styles here */
+        .main-text {
+            font-family: 'Poppins', sans-serif;
+            font-size: 48px;
+            font-weight: 400;
+            color: #333;
+            text-align: center;
+            margin: 30px 0 10px;
+            line-height: 1.4;
+        }
 
-        /* Additional style for the note */
+        .main-text .heart {
+            color: #ff1493;
+        }
+
+        .subtitle {
+            font-family: 'Poppins', sans-serif;
+            font-size: 22px;
+            font-weight: 300;
+            color: #666;
+            text-align: center;
+            margin: 10px 0 40px;
+        }
+
+        .continue-btn {
+            background: #ff1493;
+            color: white;
+            padding: 16px 50px;
+            font-size: 18px;
+            font-family: 'Poppins', sans-serif;
+            font-weight: 500;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 12px rgba(255, 20, 147, 0.3);
+        }
+
+        .continue-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 16px rgba(255, 20, 147, 0.4);
+        }
+
         .made-with-love {
             position: fixed;
-            bottom: 10px; /* Adjust this value to move it closer to the bottom */
+            bottom: 20px;
             left: 50%;
             transform: translateX(-50%);
             text-align: center;
-            color: #777;
+            color: rgba(255, 255, 255, 0.95);
+            font-family: 'Poppins', sans-serif;
+            font-size: 16px;
+            font-weight: 500;
+            text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);
+            z-index: 1000;
         }
 
-        .github-link {
-            color: #3498db;
-            text-decoration: none;
-            font-weight: bold;
+        /* Mobile Responsive */
+        @media (max-width: 768px) {
+            .container {
+                padding: 40px 30px !important;
+            }
+            
+            .main-text {
+                font-size: 36px;
+            }
+            
+            .subtitle {
+                font-size: 18px;
+            }
+            
+            .continue-btn {
+                padding: 14px 40px;
+                font-size: 16px;
+            }
+            
+            .made-with-love {
+                font-size: 14px;
+                bottom: 15px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .main-text {
+                font-size: 28px;
+            }
+            
+            .subtitle {
+                font-size: 16px;
+            }
         }
     </style>
 </head>
 <body>
     <div class="container">
-        <div>
-            <h1 class="header_text">Will you be my valentine? hehe</h1>
-        </div>
-        <div class="gif_container">
-            <img src="https://64.media.tumblr.com/44437aaa3af65ef5b5dc25b2cf1e81d1/6acc7d78ea83e207-45/s400x600/5b30035952803850ed3136fbe760ceff97ee8d19.gif" alt="Cute animated illustration">
-        </div>
-        <div class="buttons">
-            <button class="btn" id="yesButton" onclick="nextPage()">Yes</button>
-            <button class="btn" id="noButton" onmouseover="moveButton()">No</button>
-        </div>
-
-        <!-- Positioned closer to the bottom with GitHub link -->
-        <p class="made-with-love">
-            Made with love and a sprinkle of creativity by Prateek 💖✨. 
-            <a href="https://github.com/KanurkarPrateek/Valentines_Day_Proposal" class="github-link" target="_blank">⭐Star the repo on GitHub</a>.
-        </p>
+        <h1 class="main-text">Hi Ada <span class="heart">❤️</span></h1>
+        <p class="subtitle">I made something small for you.</p>
+        <button class="continue-btn" onclick="window.location.href='screen2.html'">Open it</button>
     </div>
+    
+    <p class="made-with-love">
+        Made with love by Emmanuel
+    </p>
 </body>
 </html>
